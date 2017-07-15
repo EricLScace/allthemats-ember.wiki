@@ -1,8 +1,7 @@
 # User stories
 
-## v1.0 user stories
+## v0.1 user stories
 
-The following user stories are sufficient to meet the requirements of the project:
 1. As a _letterpress compositor_, Alice wants to _determine which typeface(s) are on the matrix_ so that she can _set letterpress type with the proper matrices_.
   * Alice does not need to be a registered user to research a matrix code.
   * This search returns a single answer.
@@ -14,6 +13,10 @@ The following user stories are sufficient to meet the requirements of the projec
   * Not every matrix code that was manufactured may have an owner registered in this application.
 
 _Note:_ This version handles only Linotype-manufactured matrices, which are identified by the Δ in the matrix code.
+
+## v0.2 user stories
+In addition to v0.1 user stories:
+1. As a _letterpress compositor_, Alice wants to _determine which Linotype matrix sets contain the typeface(s) she wishes to use._
 
 ## References
 1. [_Writing Good User Stories_](http://www.mariaemerson.com/user-stories/)
