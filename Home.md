@@ -1,6 +1,9 @@
 # Welcome to the allthemats-ember wiki!
 
-## Contents
+## Index
 
-### Checklists
-[Ember template installation](cklist-ember-install)
+Checklists:
+
+> [Ember template  installation](cklist-ember-install)
+
+[User stories](user-stories)
