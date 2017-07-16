@@ -4,7 +4,8 @@
 
 Checklists:
 > [Embler CLI installation](cklist-ember-cli-install.md)
-> [Ember template  installation](cklist-ember-install)
+> [Ember template installation](cklist-ember-install)
+> [Repository management](cklist-repo-management)
 
 Licenses:
 > [Creative Commons](license-creative-commons)
