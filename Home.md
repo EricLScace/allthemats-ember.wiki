@@ -3,7 +3,15 @@
 ## Index
 
 Checklists:
-
+> [Embler CLI installation](cklist-ember-cli-install.md)
 > [Ember template  installation](cklist-ember-install)
 
+Licenses:
+> [Creative Commons](license-creative-commons)
+> [General Assembly](license-ga)
+> [GNU](license-gnu)
+> [MIT](license-mit)
+
 [User stories](user-stories)
+
+Wireframes
