@@ -18,7 +18,7 @@ This phase includes:
 
 #### Design documentation
 - [ ]  UI-UX
-  - [x]  User stories — **1/2 hr** _2017 Jul 14–15_
+  - [x]  User stories — **½ hr** _2017 Jul 14–15_
   - [ ]  UX flow — **2 hr** _2017 Jul 15-16_
   - [ ]  Wireframes — **3 hr** _2017 Jul 16_
 - [ ]  v0.2 update to ERD
@@ -29,13 +29,13 @@ This phase includes:
 - [ ]  Prepare presentation materials
 
 #### Repo preparation
-- [x] Create client v0.2 Ember template repo - **3/4 hr** _2017 Jul 14_
-  - [ ] Update README and Wiki docs from v0.1, using planning output - **1/2 hr** _2017 Jul 14_
-  - [x] Migrate issues from v0.1 - **1/2 hr** _2017 Jul 14_
-  - [ ] Identify & sort open issues into point releases - **1/4 hr** _2017 Jul 14_
+- [x] Create client v0.2 Ember template repo - **¾ hr** _2017 Jul 14_
+  - [ ] Update README and Wiki docs from v0.1, using planning output - **½ hr** _2017 Jul 14_
+  - [x] Migrate issues from v0.1 - **½ hr** _2017 Jul 14_
+  - [ ] Identify & sort open issues into point releases - **¼ hr** _2017 Jul 14_
 - [ ] v0.2 server repo:
   - [ ] Update README and Wiki docs from v0.1, using planning output
-  - [ ] Identify & sort open issues into point releases
+  - [x] Identify & sort open issues into point releases — **½ hr** _2017 Jul 16 Sun_
 
 ### Client preparation
 - [ ] Ember pre-work
