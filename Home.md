@@ -18,6 +18,6 @@
 > [User stories](user-stories)
 
 > Wireframes:
-> * [UX flow states](ux-flow-v0.2.png)
+> * [UX flow states](ux-flow-v0-2.png)
 > * [wireframe: matrix code search](wireframe-v0-2-1.png)
 > * [wireframe: attrbute search](wireframe-v0-2-4.png)
