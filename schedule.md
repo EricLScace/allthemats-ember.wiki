@@ -19,27 +19,27 @@ This phase includes:
 #### Design documentation
 - [x]  UI-UX
   - [x]  [User stories](user-stories) — **½ hr** _2017 Jul 14–15_
-  - [x]  [UX flow](ux-flow-v0-2) — **2 hr** _2017 Jul 15-16_
-  - [x]  Wireframes: [matrix code](wireframe-v0-2a.pdf) and [typographical attribute](wireframe-v0-2b.pdf) search — **6½ hr** _2017 Jul 16_
-- [ ]  v0.2 update to ERD
+  - [x]  [UX flow](ux-flow-v0-2.png) — **2 hr** _2017 Jul 15-16_
+  - [x]  Wireframes: [matrix code](wireframe-v0-2-1.png) and [typographical attribute](wireframe-v0-2-4.ong) search — **6½ hr** _2017 Jul 16_
+- [x]  v0.2 update to ERD — **4 hours** _2017 Jul 17_
 - [x]  Decompose workload into point releases — **1 hour** _2017 Jul 16_
 - [ ]  Prepare presentation materials
 
 #### Repo preparation
 - [x] Create client v0.2 Ember template repo - **¾ hr** _2017 Jul 14_
-  - [x] Update README and Wiki docs from v0.1, using planning output - **½ hr** _2017 Jul 14_
+  - [ ] Update README and Wiki docs from v0.1, using planning output - **1½ hr** _2017 Jul 14,16_
   - [x] Migrate issues from v0.1 - **½ hr** _2017 Jul 14_
   - [x] Identify & sort open issues into point releases - **½ hr** _2017 Jul 14, 16_
-- [ ] v0.2 server repo:
+- [x] v0.2 server repo:
   - [ ] Update README and Wiki docs from v0.1, using planning output
   - [x] Identify & sort open issues into point releases — **½ hr** _2017 Jul 16 Sun_
 
 ### v0.2.0 Client preparation
-- [ ] Local auth working with v0.1 local server (adjust template code)
+- [ ] Local auth working with v0.1 local server (adjust template code) — **4 hours to date** _2017 Jul 16-17_
 - [ ] Test deployment; get auth working with v0.1 Heroku server
 
 ### v0.2.0 Ember client with v0.1 functionality
-- [ ] Select an Ember table add-on
+- [x] Select an Ember table add-on **1½ hours** _2017 Jul 16_
 - [ ] Decompose functional design down to the component/utility level
 - [ ] Pseudo-code, refine decomposition
 - [ ] Code, test, deploy
