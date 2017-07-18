@@ -24,7 +24,7 @@
       },
       ...
       ```
-> - [ ] Further down in the same file, define rootURL (Note that rootURL is NOT camelcase. For example, rootUrl will not work.)
+> - [ ] Further down in the same file, define rootURL (Note that rootURL is NOT camelcase. For example, rootUrl will not work.) E.g., ` /allthemats-ember`.
 > - [ ] Also define apiHost:
   >
   ```js
