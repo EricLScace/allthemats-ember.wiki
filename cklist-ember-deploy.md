@@ -67,8 +67,9 @@ export default AjaxService.extend({
 - [ ] Create a `gh-pages` branch locally via `git checkout -b gh-pages`.
 **DO NOT PUSH TO GH-PAGES YET**
 - [ ] Remove `/dist` from `.gitignore` by adding a `#` before it.
-- [ ] Add and commit this change: `git add dist/`
-- [ ] `git status` and `add` all files changed (mainly `dist/`) and some other changes; then commit all changes.
-- [ ] Use `subtree push` to create a new `gh-page`s branch on GitHub composed only of the dist directory by using:
+- [ ] Add and commit this change: `git add dist/`.
+- [ ] Run `ember build --environment=production`.
+- [ ] Run `git status` and `add` all files changed (mainly `dist/`) and some other changes; then commit all changes.
+- [ ] Use `subtree push` to create a new `gh-pages` branch on GitHub composed only of the dist directory by using:
 `git subtree push --prefix dist origin gh-pages`
 - [ ] Go check to your github page site and ensure all requests are working and appear the same as on localhost:4200.
