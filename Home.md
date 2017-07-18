@@ -5,6 +5,7 @@
 > Checklists:
 > * [Embler CLI installation](cklist-ember-cli-install.md)
 > * [Ember template installation](cklist-ember-install)
+> * [Ember deployment checklist](cklist-ember-deploy)
 > * [Repository management](cklist-repo-management)
 
 > Licenses:
